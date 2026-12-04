@@ -618,28 +618,28 @@ See [ROADMAP.md](ROADMAP.md) for full details.
 <!-- TRIAGENTOS_DAILY_DISCOVERY_START -->
 ## 🔭 AI Ecosystem Discovery
 
-*Auto-updated daily · Last scan: **2026-12-03** · Found **50+ repos***
+*Auto-updated daily · Last scan: **2026-12-04** · Found **50+ repos***
 
 ### 🏆 Top 10 AI Repos Right Now
 
 | Rank | Repository | Stars | Category | Score |
 |------|-----------|-------|----------|-------|
-| 1 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | ⭐ 150.3k | `rag` | 100/100 |
+| 1 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | ⭐ 150.4k | `rag` | 100/100 |
 | 2 | [microsoft/autogen](https://github.com/microsoft/autogen) | ⭐ 62.0k | `general` | 100/100 |
 | 3 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | ⭐ 61.5k | `orchestration` | 100/100 |
 | 4 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ⭐ 47.9k | `general` | 100/100 |
-| 5 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | ⭐ 45.7k | `rag` | 100/100 |
+| 5 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | ⭐ 45.8k | `rag` | 100/100 |
 | 6 | [labring/FastGPT](https://github.com/labring/FastGPT) | ⭐ 30.1k | `rag` | 100/100 |
 | 7 | [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | ⭐ 27.2k | `rag` | 100/100 |
 | 8 | [jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | ⭐ 22.5k | `orchestration` | 100/100 |
-| 9 | [kortix-ai/CompanyOS](https://github.com/kortix-ai/CompanyOS) | ⭐ 20.8k | `orchestration` | 100/100 |
+| 9 | [kortix-ai/CompanyOS](https://github.com/kortix-ai/CompanyOS) | ⭐ 20.9k | `orchestration` | 100/100 |
 | 10 | [rowboatlabs/rowboat](https://github.com/rowboatlabs/rowboat) | ⭐ 18.3k | `orchestration` | 100/100 |
 
 ### 📂 By Category
 
 **🔍 Rag**
-- [**langchain-ai/langchain**](https://github.com/langchain-ai/langchain) ⭐150.3k — The agent engineering platform.
-- [**langchain-ai/langgraph**](https://github.com/langchain-ai/langgraph) ⭐45.7k — Build resilient agents.
+- [**langchain-ai/langchain**](https://github.com/langchain-ai/langchain) ⭐150.4k — The agent engineering platform.
+- [**langchain-ai/langgraph**](https://github.com/langchain-ai/langgraph) ⭐45.8k — Build resilient agents.
 - [**labring/FastGPT**](https://github.com/labring/FastGPT) ⭐30.1k — FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive 
 
 **🤖 General**
@@ -650,13 +650,13 @@ See [ROADMAP.md](ROADMAP.md) for full details.
 **⚡ Orchestration**
 - [**crewAIInc/crewAI**](https://github.com/crewAIInc/crewAI) ⭐61.5k — Framework for orchestrating role-playing, autonomous AI agents. By fostering col
 - [**jnMetaCode/agency-agents-zh**](https://github.com/jnMetaCode/agency-agents-zh) ⭐22.5k — 🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 20
-- [**kortix-ai/CompanyOS**](https://github.com/kortix-ai/CompanyOS) ⭐20.8k — Kortix CompanyOS – the open-source operating system for the AI-native company. C
+- [**kortix-ai/CompanyOS**](https://github.com/kortix-ai/CompanyOS) ⭐20.9k — Kortix CompanyOS – the open-source operating system for the AI-native company. C
 
 **🧠 Memory**
 - [**zhayujie/CowAgent**](https://github.com/zhayujie/CowAgent) ⭐48.2k — Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and s
 
 **🔐 Security**
-- [**vxcontrol/pentagi**](https://github.com/vxcontrol/pentagi) ⭐35.6k — Fully autonomous AI Agents system capable of performing complex penetration test
+- [**vxcontrol/pentagi**](https://github.com/vxcontrol/pentagi) ⭐35.7k — Fully autonomous AI Agents system capable of performing complex penetration test
 
 **🖥️ Local-models**
 - [**Fosowl/agenticSeek**](https://github.com/Fosowl/agenticSeek) ⭐27.7k — Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent 
