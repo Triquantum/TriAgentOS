@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-06T15:28:05.349Z",
+  "lastUpdated": "2026-12-07T18:54:44.452Z",
   "totalFound": 72,
   "top50": [
     {
       "name": "langchain-ai/langchain",
       "url": "https://github.com/langchain-ai/langchain",
       "description": "The agent engineering platform.",
-      "stars": 150447,
+      "stars": 150479,
       "language": "Python",
       "topics": [
         "agents",
@@ -30,9 +30,9 @@
         "rag",
         "typescript"
       ],
-      "updatedAt": "2026-12-06T08:50:57Z",
+      "updatedAt": "2026-12-07T18:36:11Z",
       "license": "MIT",
-      "forks": 25245,
+      "forks": 25246,
       "openIssues": 811,
       "score": 100,
       "category": "rag"
@@ -41,7 +41,7 @@
       "name": "microsoft/autogen",
       "url": "https://github.com/microsoft/autogen",
       "description": "A programming framework for agentic AI",
-      "stars": 61969,
+      "stars": 61971,
       "language": "Python",
       "topics": [
         "agentic",
@@ -57,8 +57,8 @@
       ],
       "updatedAt": "2026-11-12T10:19:36Z",
       "license": "CC-BY-4.0",
-      "forks": 9448,
-      "openIssues": 1178,
+      "forks": 9453,
+      "openIssues": 1177,
       "score": 100,
       "category": "general"
     },
@@ -66,7 +66,7 @@
       "name": "crewAIInc/crewAI",
       "url": "https://github.com/crewAIInc/crewAI",
       "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
-      "stars": 61575,
+      "stars": 61612,
       "language": "Python",
       "topics": [
         "agents",
@@ -75,10 +75,10 @@
         "aiagentframework",
         "llms"
       ],
-      "updatedAt": "2026-12-04T22:03:58Z",
+      "updatedAt": "2026-12-07T17:14:39Z",
       "license": "MIT",
-      "forks": 9407,
-      "openIssues": 1465,
+      "forks": 9418,
+      "openIssues": 1477,
       "score": 100,
       "category": "orchestration"
     },
@@ -86,7 +86,7 @@
       "name": "AstrBotDevs/AstrBot",
       "url": "https://github.com/AstrBotDevs/AstrBot",
       "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
-      "stars": 48019,
+      "stars": 48070,
       "language": "Python",
       "topics": [
         "agent",
@@ -107,10 +107,10 @@
         "qqbot",
         "telegram"
       ],
-      "updatedAt": "2026-12-06T13:52:21Z",
+      "updatedAt": "2026-12-07T16:14:07Z",
       "license": "AGPL-3.0",
-      "forks": 3755,
-      "openIssues": 1368,
+      "forks": 3761,
+      "openIssues": 1374,
       "score": 100,
       "category": "general"
     },
@@ -118,7 +118,7 @@
       "name": "langchain-ai/langgraph",
       "url": "https://github.com/langchain-ai/langgraph",
       "description": "Build resilient agents.",
-      "stars": 45915,
+      "stars": 45956,
       "language": "Python",
       "topics": [
         "agents",
@@ -140,10 +140,10 @@
         "python",
         "rag"
       ],
-      "updatedAt": "2026-12-06T10:31:47Z",
+      "updatedAt": "2026-12-07T18:47:04Z",
       "license": "MIT",
-      "forks": 7962,
-      "openIssues": 528,
+      "forks": 7971,
+      "openIssues": 540,
       "score": 100,
       "category": "rag"
     },
@@ -151,7 +151,7 @@
       "name": "labring/FastGPT",
       "url": "https://github.com/labring/FastGPT",
       "description": "FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems without the need for extensive setup or configuration.",
-      "stars": 30151,
+      "stars": 30160,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -165,10 +165,10 @@
         "rag",
         "workflow"
       ],
-      "updatedAt": "2026-12-06T09:34:36Z",
+      "updatedAt": "2026-12-07T16:59:58Z",
       "license": "NOASSERTION",
-      "forks": 7391,
-      "openIssues": 97,
+      "forks": 7390,
+      "openIssues": 99,
       "score": 100,
       "category": "rag"
     },
@@ -176,7 +176,7 @@
       "name": "deepset-ai/haystack",
       "url": "https://github.com/deepset-ai/haystack",
       "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
-      "stars": 27174,
+      "stars": 27182,
       "language": "Python",
       "topics": [
         "agent-framework",
@@ -200,10 +200,10 @@
         "retrieval-augmented-generation",
         "semantic-search"
       ],
-      "updatedAt": "2026-12-05T02:10:56Z",
+      "updatedAt": "2026-12-07T16:45:33Z",
       "license": "Apache-2.0",
-      "forks": 3546,
-      "openIssues": 155,
+      "forks": 3549,
+      "openIssues": 146,
       "score": 100,
       "category": "rag"
     },
@@ -211,7 +211,7 @@
       "name": "jnMetaCode/agency-agents-zh",
       "url": "https://github.com/jnMetaCode/agency-agents-zh",
       "description": "🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 20 个部门。含 64 个中国市场原创智能体（小红书/抖音/微信/飞书/钉钉/Qt 上位机/机械设计）。搭配编排器 agency-orchestrator，一句话即可让多位专家按 DAG 自动协作。",
-      "stars": 22562,
+      "stars": 22578,
       "language": "Shell",
       "topics": [
         "agency-orchestrator",
@@ -236,8 +236,8 @@
       ],
       "updatedAt": "2026-12-02T09:29:47Z",
       "license": "MIT",
-      "forks": 3605,
-      "openIssues": 4,
+      "forks": 3606,
+      "openIssues": 5,
       "score": 100,
       "category": "orchestration"
     },
@@ -245,7 +245,7 @@
       "name": "kortix-ai/CompanyOS",
       "url": "https://github.com/kortix-ai/CompanyOS",
       "description": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.",
-      "stars": 20865,
+      "stars": 20868,
       "language": "TypeScript",
       "topics": [
         "agent-orchestration",
@@ -267,10 +267,10 @@
         "self-hosted",
         "self-hosted-ai"
       ],
-      "updatedAt": "2026-12-06T13:17:20Z",
+      "updatedAt": "2026-12-07T18:50:54Z",
       "license": "NOASSERTION",
       "forks": 3485,
-      "openIssues": 85,
+      "openIssues": 76,
       "score": 100,
       "category": "orchestration"
     },
@@ -278,7 +278,7 @@
       "name": "rowboatlabs/rowboat",
       "url": "https://github.com/rowboatlabs/rowboat",
       "description": "Your agent team, in one group chat.",
-      "stars": 18350,
+      "stars": 18354,
       "language": "TypeScript",
       "topics": [
         "agents",
@@ -297,10 +297,10 @@
         "orchestration",
         "productivity"
       ],
-      "updatedAt": "2026-12-05T16:43:11Z",
+      "updatedAt": "2026-12-07T17:36:10Z",
       "license": "Apache-2.0",
-      "forks": 1841,
-      "openIssues": 235,
+      "forks": 1843,
+      "openIssues": 240,
       "score": 100,
       "category": "orchestration"
     },
@@ -308,7 +308,7 @@
       "name": "neuml/txtai",
       "url": "https://github.com/neuml/txtai",
       "description": "💡 All-in-one AI framework for semantic search, LLM orchestration and language model workflows",
-      "stars": 13786,
+      "stars": 13806,
       "language": "Python",
       "topics": [
         "agents",
@@ -332,10 +332,10 @@
         "vector-database",
         "vector-search"
       ],
-      "updatedAt": "2026-12-06T15:25:22Z",
+      "updatedAt": "2026-12-07T15:47:26Z",
       "license": "Apache-2.0",
-      "forks": 1116,
-      "openIssues": 21,
+      "forks": 1119,
+      "openIssues": 23,
       "score": 100,
       "category": "rag"
     },
@@ -343,7 +343,7 @@
       "name": "dataelement/bisheng",
       "url": "https://github.com/dataelement/bisheng",
       "description": "BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, and vibecoding app hosting with unified model management, evaluation, observability, access control, and enterprise administration.",
-      "stars": 12541,
+      "stars": 12549,
       "language": "Python",
       "topics": [
         "agent",
@@ -366,9 +366,9 @@
         "rag",
         "workflow"
       ],
-      "updatedAt": "2026-12-06T13:51:44Z",
+      "updatedAt": "2026-12-07T17:55:07Z",
       "license": "Apache-2.0",
-      "forks": 2079,
+      "forks": 2082,
       "openIssues": 53,
       "score": 100,
       "category": "rag"
@@ -377,7 +377,7 @@
       "name": "bytedance/deer-flow",
       "url": "https://github.com/bytedance/deer-flow",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "stars": 86182,
+      "stars": 86226,
       "language": "Python",
       "topics": [
         "agent",
@@ -399,10 +399,10 @@
         "superagent",
         "typescript"
       ],
-      "updatedAt": "2026-12-06T15:19:30Z",
+      "updatedAt": "2026-12-07T15:23:54Z",
       "license": "MIT",
-      "forks": 12183,
-      "openIssues": 992,
+      "forks": 12200,
+      "openIssues": 993,
       "score": 100,
       "category": "rag"
     },
@@ -410,7 +410,7 @@
       "name": "ruvnet/ruflo",
       "url": "https://github.com/ruvnet/ruflo",
       "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-      "stars": 82940,
+      "stars": 83085,
       "language": "TypeScript",
       "topics": [
         "agent-memory",
@@ -434,10 +434,10 @@
         "typescript",
         "vector-search"
       ],
-      "updatedAt": "2026-12-06T07:29:31Z",
+      "updatedAt": "2026-12-07T18:12:37Z",
       "license": "MIT",
-      "forks": 9779,
-      "openIssues": 598,
+      "forks": 9798,
+      "openIssues": 585,
       "score": 100,
       "category": "rag"
     },
@@ -445,7 +445,7 @@
       "name": "bojieli/ai-agent-book",
       "url": "https://github.com/bojieli/ai-agent-book",
       "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
-      "stars": 60911,
+      "stars": 60991,
       "language": "Python",
       "topics": [
         "agent",
@@ -462,10 +462,10 @@
         "rag",
         "reinforcement-learning"
       ],
-      "updatedAt": "2026-12-04T23:52:04Z",
+      "updatedAt": "2026-12-07T09:26:25Z",
       "license": "Apache-2.0",
-      "forks": 7179,
-      "openIssues": 13,
+      "forks": 7197,
+      "openIssues": 16,
       "score": 100,
       "category": "rag"
     },
@@ -473,7 +473,7 @@
       "name": "zhayujie/CowAgent",
       "url": "https://github.com/zhayujie/CowAgent",
       "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
-      "stars": 48252,
+      "stars": 48276,
       "language": "Python",
       "topics": [
         "ai",
@@ -494,10 +494,10 @@
         "personal-agent",
         "skills"
       ],
-      "updatedAt": "2026-12-06T11:10:31Z",
+      "updatedAt": "2026-12-07T16:01:53Z",
       "license": "MIT",
-      "forks": 10458,
-      "openIssues": 63,
+      "forks": 10457,
+      "openIssues": 70,
       "score": 100,
       "category": "memory"
     },
@@ -505,7 +505,7 @@
       "name": "LibreChat-AI/LibreChat",
       "url": "https://github.com/LibreChat-AI/LibreChat",
       "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
-      "stars": 47884,
+      "stars": 47932,
       "language": "TypeScript",
       "topics": [
         "agentic-ai",
@@ -529,10 +529,10 @@
         "self-hosted",
         "skills"
       ],
-      "updatedAt": "2026-12-06T15:22:30Z",
+      "updatedAt": "2026-12-07T18:51:12Z",
       "license": "MIT",
-      "forks": 9876,
-      "openIssues": 1021,
+      "forks": 9879,
+      "openIssues": 1033,
       "score": 100,
       "category": "rag"
     },
@@ -540,7 +540,7 @@
       "name": "NirDiamant/GenAI_Agents",
       "url": "https://github.com/NirDiamant/GenAI_Agents",
       "description": "50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.",
-      "stars": 25223,
+      "stars": 25232,
       "language": "Jupyter Notebook",
       "topics": [
         "agentic-ai",
@@ -565,7 +565,7 @@
       ],
       "updatedAt": "2026-11-24T09:20:28Z",
       "license": "NOASSERTION",
-      "forks": 4222,
+      "forks": 4225,
       "openIssues": 23,
       "score": 100,
       "category": "rag"
@@ -574,7 +574,7 @@
       "name": "nocobase/nocobase",
       "url": "https://github.com/nocobase/nocobase",
       "description": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions.",
-      "stars": 25149,
+      "stars": 25161,
       "language": "TypeScript",
       "topics": [
         "admin-dashboard",
@@ -598,10 +598,10 @@
         "workflow-engine",
         "workflows"
       ],
-      "updatedAt": "2026-12-06T15:05:32Z",
+      "updatedAt": "2026-12-07T14:38:50Z",
       "license": "NOASSERTION",
-      "forks": 2970,
-      "openIssues": 339,
+      "forks": 2974,
+      "openIssues": 340,
       "score": 100,
       "category": "orchestration"
     },
@@ -609,7 +609,7 @@
       "name": "Tencent/WeKnora",
       "url": "https://github.com/Tencent/WeKnora",
       "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
-      "stars": 38960,
+      "stars": 39056,
       "language": "Go",
       "topics": [
         "agent",
@@ -633,10 +633,10 @@
         "vector-search",
         "wiki"
       ],
-      "updatedAt": "2026-12-05T12:08:24Z",
+      "updatedAt": "2026-12-07T09:15:46Z",
       "license": "NOASSERTION",
-      "forks": 5520,
-      "openIssues": 1518,
+      "forks": 5538,
+      "openIssues": 1448,
       "score": 100,
       "category": "rag"
     },
@@ -644,7 +644,7 @@
       "name": "vxcontrol/pentagi",
       "url": "https://github.com/vxcontrol/pentagi",
       "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
-      "stars": 35775,
+      "stars": 35859,
       "language": "Go",
       "topics": [
         "ai-agents",
@@ -668,8 +668,8 @@
       ],
       "updatedAt": "2026-12-05T20:30:29Z",
       "license": "MIT",
-      "forks": 5852,
-      "openIssues": 87,
+      "forks": 5874,
+      "openIssues": 90,
       "score": 100,
       "category": "security"
     },
@@ -677,7 +677,7 @@
       "name": "e2b-dev/awesome-ai-agents",
       "url": "https://github.com/e2b-dev/awesome-ai-agents",
       "description": "A list of AI autonomous agents",
-      "stars": 31219,
+      "stars": 31236,
       "language": "Unknown",
       "topics": [
         "agent",
@@ -696,8 +696,8 @@
       ],
       "updatedAt": "2026-12-05T18:29:00Z",
       "license": "NOASSERTION",
-      "forks": 3953,
-      "openIssues": 1429,
+      "forks": 3973,
+      "openIssues": 1450,
       "score": 100,
       "category": "coding"
     },
@@ -705,7 +705,7 @@
       "name": "Fosowl/agenticSeek",
       "url": "https://github.com/Fosowl/agenticSeek",
       "description": "Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity.",
-      "stars": 27721,
+      "stars": 27720,
       "language": "Python",
       "topics": [
         "agentic-ai",
@@ -719,7 +719,7 @@
       ],
       "updatedAt": "2026-12-04T16:33:00Z",
       "license": "GPL-3.0",
-      "forks": 3121,
+      "forks": 3122,
       "openIssues": 43,
       "score": 100,
       "category": "local-models"
@@ -728,7 +728,7 @@
       "name": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "stars": 162513,
+      "stars": 162585,
       "language": "Python",
       "topics": [
         "agent",
@@ -751,10 +751,10 @@
         "skills",
         "workflow"
       ],
-      "updatedAt": "2026-12-06T15:07:48Z",
+      "updatedAt": "2026-12-07T16:39:13Z",
       "license": "NOASSERTION",
-      "forks": 25676,
-      "openIssues": 1382,
+      "forks": 25699,
+      "openIssues": 1407,
       "score": 100,
       "category": "rag"
     },
@@ -762,7 +762,7 @@
       "name": "simstudioai/sim",
       "url": "https://github.com/simstudioai/sim",
       "description": "Sim is the collaborative workspace to build, deploy, and monitor AI agents and workflows. Used by 100,000+ builders.",
-      "stars": 30264,
+      "stars": 30274,
       "language": "TypeScript",
       "topics": [
         "agent-workflow",
@@ -784,9 +784,9 @@
         "react",
         "typescript"
       ],
-      "updatedAt": "2026-12-05T17:55:54Z",
+      "updatedAt": "2026-12-07T16:58:05Z",
       "license": "Apache-2.0",
-      "forks": 3938,
+      "forks": 3941,
       "openIssues": 368,
       "score": 100,
       "category": "rag"
@@ -795,7 +795,7 @@
       "name": "eclipse-theia/theia",
       "url": "https://github.com/eclipse-theia/theia",
       "description": "Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Theia AI, the vendor-neutral AI harness platform, and powers the AI-native Theia IDE.",
-      "stars": 21806,
+      "stars": 21809,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -815,9 +815,9 @@
         "model-context-protocol",
         "typescript"
       ],
-      "updatedAt": "2026-12-04T16:50:38Z",
+      "updatedAt": "2026-12-07T13:21:17Z",
       "license": "EPL-2.0",
-      "forks": 2960,
+      "forks": 2961,
       "openIssues": 1535,
       "score": 100,
       "category": "general"
@@ -826,7 +826,7 @@
       "name": "e2b-dev/E2B",
       "url": "https://github.com/e2b-dev/E2B",
       "description": "Open-source, secure environment with real-world tools for enterprise-grade agents.",
-      "stars": 15148,
+      "stars": 15161,
       "language": "Python",
       "topics": [
         "agent",
@@ -848,10 +848,10 @@
         "software",
         "typescript"
       ],
-      "updatedAt": "2026-12-04T16:18:31Z",
+      "updatedAt": "2026-12-07T18:41:45Z",
       "license": "Apache-2.0",
       "forks": 1199,
-      "openIssues": 123,
+      "openIssues": 114,
       "score": 100,
       "category": "coding"
     },
@@ -859,7 +859,7 @@
       "name": "langchain4j/langchain4j",
       "url": "https://github.com/langchain4j/langchain4j",
       "description": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
-      "stars": 13486,
+      "stars": 13488,
       "language": "Java",
       "topics": [
         "agentic-ai",
@@ -883,10 +883,10 @@
         "tool-calling",
         "vector-database"
       ],
-      "updatedAt": "2026-12-04T17:05:50Z",
+      "updatedAt": "2026-12-07T16:06:48Z",
       "license": "Apache-2.0",
-      "forks": 2732,
-      "openIssues": 1262,
+      "forks": 2734,
+      "openIssues": 1279,
       "score": 100,
       "category": "rag"
     },
@@ -894,7 +894,7 @@
       "name": "holaboss-ai/holaOS",
       "url": "https://github.com/holaboss-ai/holaOS",
       "description": "Open-source agentic workspace enterprises can make their own. Connect the systems you already run — 100+ integrations, MCP, chat tools, apps, browser, local files — with shared memory. Any agent (Claude Code, Codex), any model, or BYOK. Set up in clicks, not months. Local-first: your data never leaves your machines.",
-      "stars": 11327,
+      "stars": 11329,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -929,7 +929,7 @@
       "name": "BlockRunAI/ClawRouter",
       "url": "https://github.com/BlockRunAI/ClawRouter",
       "description": "The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.",
-      "stars": 6676,
+      "stars": 6677,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -949,10 +949,10 @@
         "usdc",
         "x402"
       ],
-      "updatedAt": "2026-12-06T07:46:47Z",
+      "updatedAt": "2026-12-07T12:23:26Z",
       "license": "MIT",
-      "forks": 653,
-      "openIssues": 0,
+      "forks": 652,
+      "openIssues": 6,
       "score": 100,
       "category": "local-models"
     },
@@ -960,7 +960,7 @@
       "name": "vllm-project/semantic-router",
       "url": "https://github.com/vllm-project/semantic-router",
       "description": "An open, programmable decision layer for models and compute.",
-      "stars": 6640,
+      "stars": 6654,
       "language": "Go",
       "topics": [
         "ai-gateway",
@@ -975,10 +975,10 @@
         "transformer",
         "vllm"
       ],
-      "updatedAt": "2026-12-06T14:44:32Z",
+      "updatedAt": "2026-12-07T18:17:51Z",
       "license": "Apache-2.0",
-      "forks": 1192,
-      "openIssues": 715,
+      "forks": 1197,
+      "openIssues": 726,
       "score": 100,
       "category": "general"
     },
@@ -986,7 +986,7 @@
       "name": "edison7009/EchoBird",
       "url": "https://github.com/edison7009/EchoBird",
       "description": "All-in-one AI desktop app: one-click install for Claude Code, Codex CLI, DeepSeek and more, manage AI accounts and quotas, smart model routing with auto-failover, voice input, and run local LLMs. Bonus: a Token Pet that grows as you use AI.",
-      "stars": 3610,
+      "stars": 3613,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -1006,7 +1006,7 @@
         "rust",
         "zcode"
       ],
-      "updatedAt": "2026-12-06T13:35:22Z",
+      "updatedAt": "2026-12-07T18:21:09Z",
       "license": "MIT",
       "forks": 410,
       "openIssues": 401,
@@ -1017,7 +1017,7 @@
       "name": "cft0808/edict",
       "url": "https://github.com/cft0808/edict",
       "description": "🏛️ 三省六部制 · OpenClaw Multi-Agent Orchestration System — 9 specialized AI agents with real-time dashboard, model config, and full audit trails",
-      "stars": 17157,
+      "stars": 17161,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -1036,7 +1036,7 @@
       ],
       "updatedAt": "2026-09-28T02:33:22Z",
       "license": "MIT",
-      "forks": 1774,
+      "forks": 1776,
       "openIssues": 16,
       "score": 98,
       "category": "security"
@@ -1045,7 +1045,7 @@
       "name": "openai/openai-agents-python",
       "url": "https://github.com/openai/openai-agents-python",
       "description": "A lightweight, powerful framework for multi-agent workflows",
-      "stars": 31072,
+      "stars": 31080,
       "language": "Python",
       "topics": [
         "agents",
@@ -1056,10 +1056,10 @@
         "openai",
         "python"
       ],
-      "updatedAt": "2026-12-06T13:51:08Z",
+      "updatedAt": "2026-12-07T18:46:23Z",
       "license": "MIT",
-      "forks": 5183,
-      "openIssues": 43,
+      "forks": 5186,
+      "openIssues": 28,
       "score": 97,
       "category": "orchestration"
     },
@@ -1067,7 +1067,7 @@
       "name": "zeroclaw-labs/zeroclaw",
       "url": "https://github.com/zeroclaw-labs/zeroclaw",
       "description": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
-      "stars": 33692,
+      "stars": 33705,
       "language": "Rust",
       "topics": [
         "agent",
@@ -1079,10 +1079,10 @@
         "os",
         "zeroclaw"
       ],
-      "updatedAt": "2026-12-06T15:12:58Z",
+      "updatedAt": "2026-12-07T10:08:29Z",
       "license": "Apache-2.0",
-      "forks": 5069,
-      "openIssues": 1296,
+      "forks": 5074,
+      "openIssues": 1262,
       "score": 97,
       "category": "general"
     },
@@ -1090,7 +1090,7 @@
       "name": "activepieces/activepieces",
       "url": "https://github.com/activepieces/activepieces",
       "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
-      "stars": 25914,
+      "stars": 25938,
       "language": "TypeScript",
       "topics": [
         "ai-agent",
@@ -1107,10 +1107,10 @@
         "workflow-automation",
         "workflows"
       ],
-      "updatedAt": "2026-12-06T15:27:41Z",
+      "updatedAt": "2026-12-07T18:36:07Z",
       "license": "NOASSERTION",
-      "forks": 4602,
-      "openIssues": 891,
+      "forks": 4613,
+      "openIssues": 915,
       "score": 97,
       "category": "orchestration"
     },
@@ -1118,7 +1118,7 @@
       "name": "elizaOS/eliza",
       "url": "https://github.com/elizaOS/eliza",
       "description": "Open source agentic operating system",
-      "stars": 19956,
+      "stars": 19958,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -1137,10 +1137,10 @@
         "swarm",
         "telegram"
       ],
-      "updatedAt": "2026-12-06T15:26:26Z",
+      "updatedAt": "2026-12-07T12:38:15Z",
       "license": "MIT",
-      "forks": 5912,
-      "openIssues": 28,
+      "forks": 5913,
+      "openIssues": 40,
       "score": 97,
       "category": "rag"
     },
@@ -1148,7 +1148,7 @@
       "name": "QuantumNous/new-api",
       "url": "https://github.com/QuantumNous/new-api",
       "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
-      "stars": 53066,
+      "stars": 53127,
       "language": "Go",
       "topics": [
         "ai-gateway",
@@ -1165,8 +1165,8 @@
       ],
       "updatedAt": "2026-12-06T08:18:37Z",
       "license": "AGPL-3.0",
-      "forks": 13027,
-      "openIssues": 1238,
+      "forks": 13049,
+      "openIssues": 1245,
       "score": 97,
       "category": "general"
     },
@@ -1198,7 +1198,7 @@
         "vibe-coding",
         "workflow"
       ],
-      "updatedAt": "2026-12-06T15:12:14Z",
+      "updatedAt": "2026-12-07T18:52:41Z",
       "license": "Apache-2.0",
       "forks": 330,
       "openIssues": 48,
@@ -1209,7 +1209,7 @@
       "name": "khoj-ai/khoj",
       "url": "https://github.com/khoj-ai/khoj",
       "description": "Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.",
-      "stars": 38370,
+      "stars": 38381,
       "language": "Python",
       "topics": [
         "agent",
@@ -1235,7 +1235,7 @@
       ],
       "updatedAt": "2026-08-02T01:55:40Z",
       "license": "AGPL-3.0",
-      "forks": 2579,
+      "forks": 2583,
       "openIssues": 182,
       "score": 96,
       "category": "rag"
@@ -1262,10 +1262,10 @@
         "local-first",
         "mcp"
       ],
-      "updatedAt": "2026-12-06T05:41:14Z",
+      "updatedAt": "2026-12-07T17:22:44Z",
       "license": "MIT",
       "forks": 199,
-      "openIssues": 47,
+      "openIssues": 38,
       "score": 96,
       "category": "local-models"
     },
@@ -1273,7 +1273,7 @@
       "name": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
-      "stars": 333688,
+      "stars": 334363,
       "language": "Shell",
       "topics": [
         "ai",
@@ -1287,8 +1287,8 @@
       ],
       "updatedAt": "2026-11-28T05:13:56Z",
       "license": "MIT",
-      "forks": 29924,
-      "openIssues": 389,
+      "forks": 29938,
+      "openIssues": 390,
       "score": 94,
       "category": "general"
     },
@@ -1296,7 +1296,7 @@
       "name": "TencentCloud/TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
       "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
-      "stars": 31366,
+      "stars": 31389,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -1309,10 +1309,10 @@
         "openclaw-plugin",
         "vector-search"
       ],
-      "updatedAt": "2026-12-06T14:07:22Z",
+      "updatedAt": "2026-12-07T14:09:00Z",
       "license": "NOASSERTION",
-      "forks": 3085,
-      "openIssues": 864,
+      "forks": 3087,
+      "openIssues": 861,
       "score": 94,
       "category": "rag"
     },
@@ -1320,7 +1320,7 @@
       "name": "assafelovic/gpt-researcher",
       "url": "https://github.com/assafelovic/gpt-researcher",
       "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
-      "stars": 31083,
+      "stars": 31093,
       "language": "Python",
       "topics": [
         "agent",
@@ -1337,8 +1337,8 @@
       ],
       "updatedAt": "2026-11-28T18:34:39Z",
       "license": "Apache-2.0",
-      "forks": 4308,
-      "openIssues": 57,
+      "forks": 4309,
+      "openIssues": 60,
       "score": 94,
       "category": "general"
     },
@@ -1346,7 +1346,7 @@
       "name": "apache/airflow",
       "url": "https://github.com/apache/airflow",
       "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
-      "stars": 47852,
+      "stars": 47861,
       "language": "Python",
       "topics": [
         "airflow",
@@ -1370,10 +1370,10 @@
         "workflow-engine",
         "workflow-orchestration"
       ],
-      "updatedAt": "2026-12-06T15:26:32Z",
+      "updatedAt": "2026-12-07T18:41:02Z",
       "license": "Apache-2.0",
-      "forks": 18507,
-      "openIssues": 2070,
+      "forks": 18517,
+      "openIssues": 2091,
       "score": 94,
       "category": "orchestration"
     },
@@ -1381,7 +1381,7 @@
       "name": "Skyvern-AI/skyvern",
       "url": "https://github.com/Skyvern-AI/skyvern",
       "description": "Automate browser based workflows with AI",
-      "stars": 23622,
+      "stars": 23627,
       "language": "Python",
       "topics": [
         "ai",
@@ -1401,10 +1401,10 @@
         "vision",
         "workflow"
       ],
-      "updatedAt": "2026-12-06T15:16:38Z",
+      "updatedAt": "2026-12-07T18:51:35Z",
       "license": "AGPL-3.0",
-      "forks": 2268,
-      "openIssues": 321,
+      "forks": 2272,
+      "openIssues": 324,
       "score": 94,
       "category": "orchestration"
     },
@@ -1412,7 +1412,7 @@
       "name": "osaurus-ai/osaurus",
       "url": "https://github.com/osaurus-ai/osaurus",
       "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
-      "stars": 8269,
+      "stars": 8277,
       "language": "Swift",
       "topics": [
         "anthropic",
@@ -1426,10 +1426,10 @@
         "openai",
         "swift"
       ],
-      "updatedAt": "2026-12-06T14:55:50Z",
+      "updatedAt": "2026-12-07T18:10:06Z",
       "license": "MIT",
       "forks": 503,
-      "openIssues": 243,
+      "openIssues": 246,
       "score": 94,
       "category": "local-models"
     },
@@ -1437,7 +1437,7 @@
       "name": "danielmiessler/LifeOS",
       "url": "https://github.com/danielmiessler/LifeOS",
       "description": "⛰️ LifeOS — The AI-powered Life Operating System that helps you hill climb to wherever you're going.",
-      "stars": 20792,
+      "stars": 20827,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -1452,8 +1452,8 @@
       ],
       "updatedAt": "2026-11-18T16:10:38Z",
       "license": "MIT",
-      "forks": 2602,
-      "openIssues": 65,
+      "forks": 2605,
+      "openIssues": 79,
       "score": 94,
       "category": "coding"
     },
@@ -1461,7 +1461,7 @@
       "name": "ComposioHQ/awesome-claude-skills",
       "url": "https://github.com/ComposioHQ/awesome-claude-skills",
       "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
-      "stars": 81114,
+      "stars": 81197,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -1484,8 +1484,8 @@
       ],
       "updatedAt": "2026-09-18T07:16:11Z",
       "license": "Unknown",
-      "forks": 10101,
-      "openIssues": 1956,
+      "forks": 10119,
+      "openIssues": 1949,
       "score": 93,
       "category": "orchestration"
     },
@@ -1506,7 +1506,7 @@
       ],
       "updatedAt": "2026-11-02T15:42:56Z",
       "license": "MIT",
-      "forks": 596,
+      "forks": 595,
       "openIssues": 182,
       "score": 93,
       "category": "general"
