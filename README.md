@@ -618,7 +618,7 @@ See [ROADMAP.md](ROADMAP.md) for full details.
 <!-- TRIAGENTOS_DAILY_DISCOVERY_START -->
 ## 🔭 AI Ecosystem Discovery
 
-*Auto-updated daily · Last scan: **2026-12-09** · Found **50+ repos***
+*Auto-updated daily · Last scan: **2026-12-10** · Found **50+ repos***
 
 ### 🏆 Top 10 AI Repos Right Now
 
@@ -628,7 +628,7 @@ See [ROADMAP.md](ROADMAP.md) for full details.
 | 2 | [microsoft/autogen](https://github.com/microsoft/autogen) | ⭐ 62.0k | `general` | 100/100 |
 | 3 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | ⭐ 61.7k | `orchestration` | 100/100 |
 | 4 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ⭐ 48.2k | `general` | 100/100 |
-| 5 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | ⭐ 46.0k | `rag` | 100/100 |
+| 5 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | ⭐ 46.1k | `rag` | 100/100 |
 | 6 | [labring/FastGPT](https://github.com/labring/FastGPT) | ⭐ 30.2k | `rag` | 100/100 |
 | 7 | [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | ⭐ 27.2k | `rag` | 100/100 |
 | 8 | [jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | ⭐ 22.6k | `orchestration` | 100/100 |
@@ -639,13 +639,13 @@ See [ROADMAP.md](ROADMAP.md) for full details.
 
 **🔍 Rag**
 - [**langchain-ai/langchain**](https://github.com/langchain-ai/langchain) ⭐150.6k — The agent engineering platform.
-- [**langchain-ai/langgraph**](https://github.com/langchain-ai/langgraph) ⭐46.0k — Build resilient agents.
+- [**langchain-ai/langgraph**](https://github.com/langchain-ai/langgraph) ⭐46.1k — Build resilient agents.
 - [**labring/FastGPT**](https://github.com/labring/FastGPT) ⭐30.2k — FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive 
 
 **🤖 General**
 - [**microsoft/autogen**](https://github.com/microsoft/autogen) ⭐62.0k — A programming framework for agentic AI
 - [**AstrBotDevs/AstrBot**](https://github.com/AstrBotDevs/AstrBot) ⭐48.2k — AI Agent Assistant & development framework that integrates lots of IM platforms,
-- [**eclipse-theia/theia**](https://github.com/eclipse-theia/theia) ⭐21.8k — Eclipse Theia is an open-source platform for building custom IDEs and tools for 
+- [**zeroclaw-labs/zeroclaw**](https://github.com/zeroclaw-labs/zeroclaw) ⭐33.7k — Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, 
 
 **⚡ Orchestration**
 - [**crewAIInc/crewAI**](https://github.com/crewAIInc/crewAI) ⭐61.7k — Framework for orchestrating role-playing, autonomous AI agents. By fostering col
