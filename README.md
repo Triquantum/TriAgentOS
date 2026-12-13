@@ -618,7 +618,7 @@ See [ROADMAP.md](ROADMAP.md) for full details.
 <!-- TRIAGENTOS_DAILY_DISCOVERY_START -->
 ## 🔭 AI Ecosystem Discovery
 
-*Auto-updated daily · Last scan: **2026-12-12** · Found **50+ repos***
+*Auto-updated daily · Last scan: **2026-12-13** · Found **50+ repos***
 
 ### 🏆 Top 10 AI Repos Right Now
 
@@ -626,8 +626,8 @@ See [ROADMAP.md](ROADMAP.md) for full details.
 |------|-----------|-------|----------|-------|
 | 1 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | ⭐ 150.7k | `rag` | 100/100 |
 | 2 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | ⭐ 61.8k | `orchestration` | 100/100 |
-| 3 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ⭐ 48.3k | `general` | 100/100 |
-| 4 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | ⭐ 46.2k | `rag` | 100/100 |
+| 3 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ⭐ 48.4k | `general` | 100/100 |
+| 4 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | ⭐ 46.3k | `rag` | 100/100 |
 | 5 | [labring/FastGPT](https://github.com/labring/FastGPT) | ⭐ 30.2k | `rag` | 100/100 |
 | 6 | [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | ⭐ 27.2k | `rag` | 100/100 |
 | 7 | [jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | ⭐ 22.7k | `orchestration` | 100/100 |
@@ -639,7 +639,7 @@ See [ROADMAP.md](ROADMAP.md) for full details.
 
 **🔍 Rag**
 - [**langchain-ai/langchain**](https://github.com/langchain-ai/langchain) ⭐150.7k — The agent engineering platform.
-- [**langchain-ai/langgraph**](https://github.com/langchain-ai/langgraph) ⭐46.2k — Build resilient agents.
+- [**langchain-ai/langgraph**](https://github.com/langchain-ai/langgraph) ⭐46.3k — Build resilient agents.
 - [**labring/FastGPT**](https://github.com/labring/FastGPT) ⭐30.2k — FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive 
 
 **⚡ Orchestration**
@@ -648,7 +648,7 @@ See [ROADMAP.md](ROADMAP.md) for full details.
 - [**kortix-ai/CompanyOS**](https://github.com/kortix-ai/CompanyOS) ⭐20.9k — Kortix CompanyOS – the open-source operating system for the AI-native company. C
 
 **🤖 General**
-- [**AstrBotDevs/AstrBot**](https://github.com/AstrBotDevs/AstrBot) ⭐48.3k — AI Agent Assistant & development framework that integrates lots of IM platforms,
+- [**AstrBotDevs/AstrBot**](https://github.com/AstrBotDevs/AstrBot) ⭐48.4k — AI Agent Assistant & development framework that integrates lots of IM platforms,
 - [**zeroclaw-labs/zeroclaw**](https://github.com/zeroclaw-labs/zeroclaw) ⭐33.8k — Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, 
 - [**eclipse-theia/theia**](https://github.com/eclipse-theia/theia) ⭐21.8k — Eclipse Theia is an open-source platform for building custom IDEs and tools for 
 
