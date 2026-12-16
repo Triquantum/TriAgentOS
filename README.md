@@ -618,7 +618,7 @@ See [ROADMAP.md](ROADMAP.md) for full details.
 <!-- TRIAGENTOS_DAILY_DISCOVERY_START -->
 ## 🔭 AI Ecosystem Discovery
 
-*Auto-updated daily · Last scan: **2026-12-15** · Found **50+ repos***
+*Auto-updated daily · Last scan: **2026-12-16** · Found **50+ repos***
 
 ### 🏆 Top 10 AI Repos Right Now
 
@@ -626,8 +626,8 @@ See [ROADMAP.md](ROADMAP.md) for full details.
 |------|-----------|-------|----------|-------|
 | 1 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | ⭐ 150.8k | `rag` | 100/100 |
 | 2 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | ⭐ 61.9k | `orchestration` | 100/100 |
-| 3 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ⭐ 48.4k | `general` | 100/100 |
-| 4 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | ⭐ 46.3k | `rag` | 100/100 |
+| 3 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ⭐ 48.5k | `general` | 100/100 |
+| 4 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | ⭐ 46.4k | `rag` | 100/100 |
 | 5 | [labring/FastGPT](https://github.com/labring/FastGPT) | ⭐ 30.2k | `rag` | 100/100 |
 | 6 | [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | ⭐ 27.2k | `rag` | 100/100 |
 | 7 | [jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | ⭐ 22.7k | `orchestration` | 100/100 |
@@ -639,7 +639,7 @@ See [ROADMAP.md](ROADMAP.md) for full details.
 
 **🔍 Rag**
 - [**langchain-ai/langchain**](https://github.com/langchain-ai/langchain) ⭐150.8k — The agent engineering platform.
-- [**langchain-ai/langgraph**](https://github.com/langchain-ai/langgraph) ⭐46.3k — Build resilient agents.
+- [**langchain-ai/langgraph**](https://github.com/langchain-ai/langgraph) ⭐46.4k — Build resilient agents.
 - [**labring/FastGPT**](https://github.com/labring/FastGPT) ⭐30.2k — FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive 
 
 **⚡ Orchestration**
@@ -648,22 +648,22 @@ See [ROADMAP.md](ROADMAP.md) for full details.
 - [**kortix-ai/CompanyOS**](https://github.com/kortix-ai/CompanyOS) ⭐20.9k — Kortix CompanyOS – the open-source operating system for the AI-native company. C
 
 **🤖 General**
-- [**AstrBotDevs/AstrBot**](https://github.com/AstrBotDevs/AstrBot) ⭐48.4k — AI Agent Assistant & development framework that integrates lots of IM platforms,
+- [**AstrBotDevs/AstrBot**](https://github.com/AstrBotDevs/AstrBot) ⭐48.5k — AI Agent Assistant & development framework that integrates lots of IM platforms,
 - [**zeroclaw-labs/zeroclaw**](https://github.com/zeroclaw-labs/zeroclaw) ⭐33.8k — Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, 
 - [**eclipse-theia/theia**](https://github.com/eclipse-theia/theia) ⭐21.8k — Eclipse Theia is an open-source platform for building custom IDEs and tools for 
 
 **🧠 Memory**
-- [**zhayujie/CowAgent**](https://github.com/zhayujie/CowAgent) ⭐48.3k — Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and s
+- [**zhayujie/CowAgent**](https://github.com/zhayujie/CowAgent) ⭐48.4k — Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and s
 
 **🔐 Security**
-- [**vxcontrol/pentagi**](https://github.com/vxcontrol/pentagi) ⭐36.2k — Fully autonomous AI Agents system capable of performing complex penetration test
+- [**vxcontrol/pentagi**](https://github.com/vxcontrol/pentagi) ⭐36.3k — Fully autonomous AI Agents system capable of performing complex penetration test
 
 **💻 Coding**
 - [**e2b-dev/awesome-ai-agents**](https://github.com/e2b-dev/awesome-ai-agents) ⭐31.3k — A list of AI autonomous agents
-- [**e2b-dev/E2B**](https://github.com/e2b-dev/E2B) ⭐15.2k — Open-source, secure environment with real-world tools for enterprise-grade agent
+- [**e2b-dev/E2B**](https://github.com/e2b-dev/E2B) ⭐15.3k — Open-source, secure environment with real-world tools for enterprise-grade agent
 
 **🖥️ Local-models**
-- [**Fosowl/agenticSeek**](https://github.com/Fosowl/agenticSeek) ⭐27.7k — Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent 
+- [**Fosowl/agenticSeek**](https://github.com/Fosowl/agenticSeek) ⭐27.8k — Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent 
 - [**holaboss-ai/holaOS**](https://github.com/holaboss-ai/holaOS) ⭐11.3k — Open-source agentic workspace enterprises can make their own. Connect the system
 
 > Run `tri discover` to refresh · Full data: [`registry/repos.json`](registry/repos.json)
