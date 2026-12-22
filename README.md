@@ -618,13 +618,13 @@ See [ROADMAP.md](ROADMAP.md) for full details.
 <!-- TRIAGENTOS_DAILY_DISCOVERY_START -->
 ## 🔭 AI Ecosystem Discovery
 
-*Auto-updated daily · Last scan: **2026-12-21** · Found **50+ repos***
+*Auto-updated daily · Last scan: **2026-12-22** · Found **50+ repos***
 
 ### 🏆 Top 10 AI Repos Right Now
 
 | Rank | Repository | Stars | Category | Score |
 |------|-----------|-------|----------|-------|
-| 1 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | ⭐ 151.0k | `rag` | 100/100 |
+| 1 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | ⭐ 151.1k | `rag` | 100/100 |
 | 2 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | ⭐ 62.1k | `orchestration` | 100/100 |
 | 3 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ⭐ 48.7k | `general` | 100/100 |
 | 4 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | ⭐ 46.6k | `rag` | 100/100 |
@@ -638,7 +638,7 @@ See [ROADMAP.md](ROADMAP.md) for full details.
 ### 📂 By Category
 
 **🔍 Rag**
-- [**langchain-ai/langchain**](https://github.com/langchain-ai/langchain) ⭐151.0k — The agent engineering platform.
+- [**langchain-ai/langchain**](https://github.com/langchain-ai/langchain) ⭐151.1k — The agent engineering platform.
 - [**langchain-ai/langgraph**](https://github.com/langchain-ai/langgraph) ⭐46.6k — Build resilient agents.
 - [**labring/FastGPT**](https://github.com/labring/FastGPT) ⭐30.2k — FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive 
 
@@ -648,15 +648,15 @@ See [ROADMAP.md](ROADMAP.md) for full details.
 - [**kortix-ai/CompanyOS**](https://github.com/kortix-ai/CompanyOS) ⭐20.9k — Kortix CompanyOS – the open-source operating system for the AI-native company. C
 
 **🤖 General**
-- [**AstrBotDevs/AstrBot**](https://github.com/AstrBotDevs/AstrBot) ⭐48.7k — AI Agent Assistant & development framework that integrates lots of IM platforms,
+- [**AstrBotDevs/AstrBot**](https://github.com/AstrBotDevs/AstrBot) ⭐48.7k — 在任意聊天工具中，打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. 
 - [**zeroclaw-labs/zeroclaw**](https://github.com/zeroclaw-labs/zeroclaw) ⭐33.9k — Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, 
 - [**eclipse-theia/theia**](https://github.com/eclipse-theia/theia) ⭐21.9k — Eclipse Theia is an open-source platform for building custom IDEs and tools for 
 
 **🧠 Memory**
-- [**zhayujie/CowAgent**](https://github.com/zhayujie/CowAgent) ⭐48.4k — Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and s
+- [**zhayujie/CowAgent**](https://github.com/zhayujie/CowAgent) ⭐48.5k — Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and s
 
 **🔐 Security**
-- [**vxcontrol/pentagi**](https://github.com/vxcontrol/pentagi) ⭐36.6k — Fully autonomous AI Agents system capable of performing complex penetration test
+- [**vxcontrol/pentagi**](https://github.com/vxcontrol/pentagi) ⭐36.7k — Fully autonomous AI Agents system capable of performing complex penetration test
 
 **💻 Coding**
 - [**e2b-dev/awesome-ai-agents**](https://github.com/e2b-dev/awesome-ai-agents) ⭐31.4k — A list of AI autonomous agents
