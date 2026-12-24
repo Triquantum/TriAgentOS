@@ -618,7 +618,7 @@ See [ROADMAP.md](ROADMAP.md) for full details.
 <!-- TRIAGENTOS_DAILY_DISCOVERY_START -->
 ## 🔭 AI Ecosystem Discovery
 
-*Auto-updated daily · Last scan: **2026-12-23** · Found **50+ repos***
+*Auto-updated daily · Last scan: **2026-12-24** · Found **50+ repos***
 
 ### 🏆 Top 10 AI Repos Right Now
 
@@ -626,7 +626,7 @@ See [ROADMAP.md](ROADMAP.md) for full details.
 |------|-----------|-------|----------|-------|
 | 1 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | ⭐ 151.1k | `rag` | 100/100 |
 | 2 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | ⭐ 62.2k | `orchestration` | 100/100 |
-| 3 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ⭐ 48.7k | `general` | 100/100 |
+| 3 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ⭐ 48.8k | `general` | 100/100 |
 | 4 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | ⭐ 46.7k | `rag` | 100/100 |
 | 5 | [labring/FastGPT](https://github.com/labring/FastGPT) | ⭐ 30.2k | `rag` | 100/100 |
 | 6 | [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | ⭐ 27.3k | `rag` | 100/100 |
@@ -648,7 +648,7 @@ See [ROADMAP.md](ROADMAP.md) for full details.
 - [**kortix-ai/CompanyOS**](https://github.com/kortix-ai/CompanyOS) ⭐21.0k — Kortix CompanyOS – the open-source operating system for the AI-native company. C
 
 **🤖 General**
-- [**AstrBotDevs/AstrBot**](https://github.com/AstrBotDevs/AstrBot) ⭐48.7k — 在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. /
+- [**AstrBotDevs/AstrBot**](https://github.com/AstrBotDevs/AstrBot) ⭐48.8k — 在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. /
 - [**zeroclaw-labs/zeroclaw**](https://github.com/zeroclaw-labs/zeroclaw) ⭐33.9k — Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, 
 - [**eclipse-theia/theia**](https://github.com/eclipse-theia/theia) ⭐21.9k — Eclipse Theia is an open-source platform for building custom IDEs and tools for 
 
@@ -657,14 +657,15 @@ See [ROADMAP.md](ROADMAP.md) for full details.
 
 **🔐 Security**
 - [**vxcontrol/pentagi**](https://github.com/vxcontrol/pentagi) ⭐36.8k — Fully autonomous AI Agents system capable of performing complex penetration test
-- [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) ⭐22.9k — Autonomous Hacking Agent for Red Team
+- [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) ⭐23.4k — Autonomous Hacking Agent for Red Team
 
 **💻 Coding**
 - [**e2b-dev/awesome-ai-agents**](https://github.com/e2b-dev/awesome-ai-agents) ⭐31.5k — A list of AI autonomous agents
-- [**e2b-dev/E2B**](https://github.com/e2b-dev/E2B) ⭐15.3k — Open-source, secure environment with real-world tools for enterprise-grade agent
+- [**e2b-dev/E2B**](https://github.com/e2b-dev/E2B) ⭐15.4k — Open-source, secure environment with real-world tools for enterprise-grade agent
 
 **🖥️ Local-models**
 - [**Fosowl/agenticSeek**](https://github.com/Fosowl/agenticSeek) ⭐27.8k — Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent 
+- [**CherryHQ/cherry-studio**](https://github.com/CherryHQ/cherry-studio) ⭐54.8k — Open-source AI workspace for multi-model chat and workflow automation. Build AI 
 
 > Run `tri discover` to refresh · Full data: [`registry/repos.json`](registry/repos.json)
 
