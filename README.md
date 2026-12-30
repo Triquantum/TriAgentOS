@@ -618,13 +618,13 @@ See [ROADMAP.md](ROADMAP.md) for full details.
 <!-- TRIAGENTOS_DAILY_DISCOVERY_START -->
 ## 🔭 AI Ecosystem Discovery
 
-*Auto-updated daily · Last scan: **2026-12-29** · Found **50+ repos***
+*Auto-updated daily · Last scan: **2026-12-30** · Found **50+ repos***
 
 ### 🏆 Top 10 AI Repos Right Now
 
 | Rank | Repository | Stars | Category | Score |
 |------|-----------|-------|----------|-------|
-| 1 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | ⭐ 151.3k | `rag` | 100/100 |
+| 1 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | ⭐ 151.4k | `rag` | 100/100 |
 | 2 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | ⭐ 62.4k | `orchestration` | 100/100 |
 | 3 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ⭐ 49.0k | `general` | 100/100 |
 | 4 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | ⭐ 47.0k | `rag` | 100/100 |
@@ -638,7 +638,7 @@ See [ROADMAP.md](ROADMAP.md) for full details.
 ### 📂 By Category
 
 **🔍 Rag**
-- [**langchain-ai/langchain**](https://github.com/langchain-ai/langchain) ⭐151.3k — The agent engineering platform.
+- [**langchain-ai/langchain**](https://github.com/langchain-ai/langchain) ⭐151.4k — The agent engineering platform.
 - [**langchain-ai/langgraph**](https://github.com/langchain-ai/langgraph) ⭐47.0k — Build resilient agents.
 - [**labring/FastGPT**](https://github.com/labring/FastGPT) ⭐30.3k — FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive 
 
@@ -656,16 +656,16 @@ See [ROADMAP.md](ROADMAP.md) for full details.
 - [**zhayujie/CowAgent**](https://github.com/zhayujie/CowAgent) ⭐48.6k — Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and s
 
 **🔐 Security**
-- [**vxcontrol/pentagi**](https://github.com/vxcontrol/pentagi) ⭐37.2k — Fully autonomous AI Agents system capable of performing complex penetration test
-- [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) ⭐29.6k — Autonomous Hacking Agent for Red Team
+- [**vxcontrol/pentagi**](https://github.com/vxcontrol/pentagi) ⭐37.3k — Fully autonomous AI Agents system capable of performing complex penetration test
+- [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) ⭐31.4k — Autonomous Hacking Agent for Red Team
 
 **💻 Coding**
-- [**e2b-dev/awesome-ai-agents**](https://github.com/e2b-dev/awesome-ai-agents) ⭐31.5k — A list of AI autonomous agents
+- [**e2b-dev/awesome-ai-agents**](https://github.com/e2b-dev/awesome-ai-agents) ⭐31.6k — A list of AI autonomous agents
 - [**e2b-dev/E2B**](https://github.com/e2b-dev/E2B) ⭐15.4k — Open-source, secure environment with real-world tools for enterprise-grade agent
 
 **🖥️ Local-models**
 - [**Fosowl/agenticSeek**](https://github.com/Fosowl/agenticSeek) ⭐27.8k — Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent 
-- [**CherryHQ/cherry-studio**](https://github.com/CherryHQ/cherry-studio) ⭐54.9k — Open-source AI workspace for multi-model chat and workflow automation. Build AI 
+- [**CherryHQ/cherry-studio**](https://github.com/CherryHQ/cherry-studio) ⭐55.0k — Open-source AI workspace for multi-model chat and workflow automation. Build AI 
 
 > Run `tri discover` to refresh · Full data: [`registry/repos.json`](registry/repos.json)
 
